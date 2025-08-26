@@ -1,0 +1,65 @@
+.QRScannerPage {
+    position : absolute;
+    min-height: 100dvh;
+    min-width: 100vw;
+    overflow: hidden;
+    p {
+        margin: 0;
+    }
+    .QRScannerHeader {
+        padding-top: 2vh;
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+    .QRScannerContent{
+        position: absolute;
+        bottom: 0;
+        width: 100vw;
+        height: 90dvh;
+        Background-color: #494949;
+        border-radius: 24px 24px 0  0 ;
+        color: #F3E7D7;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .QRScannerInfo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 1.3rem;
+        font-weight: 600;
+        padding-bottom: 2vh;
+    }
+
+    button {
+            position: absolute;
+            bottom: 5vh;
+            left: 10svw;
+            color: #E75E55;
+            .Arrow {
+                width: 52px;
+                height: 44px;
+                color: #E75E55;
+            }
+        }
+    .QRScannerContainer {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    #qr-scanner {
+      border-radius: 1rem;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      
+    }
+    }
+}

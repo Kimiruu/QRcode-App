@@ -1,0 +1,31 @@
+.custom-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-bottom: 2.5px solid #f3e7d7; // couleur du trait
+    outline: none;
+    color: #f3e7d7; // texte clair
+    font-size: 1.2rem;
+    padding: 0.5rem 2rem 0.5rem 0; // espace pour l’icône
+
+    &::placeholder {
+      color: #f3e7d7;
+      opacity: 0.7;
+      font-weight: 400;
+    }
+  }
+
+  .input-button {
+    position: absolute;
+    right: 0.5rem;
+    color: #E75E55;
+    font-size: 1.5rem;
+    pointer-events: pointer; 
+  }
+}

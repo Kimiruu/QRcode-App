@@ -1,0 +1,64 @@
+.TeamLanding {
+    position : absolute;
+    min-height: 100dvh;
+    min-width: 100vw;
+    overflow: hidden;
+  .TeamLandingContent {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100dvh;
+    align-items: center;
+    justify-content: space-between;
+    .TeamHeader {
+        background-color: #494949;
+        border-radius: 0  0 24px 24px;
+        width: 100vw;
+        height: 15vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #F3E7D7;
+        font-size: 1.5rem;
+        p {
+          margin: 0 5vw;
+        }
+        button {
+            color: #E75E55;
+            margin: 0 5vw;
+        }
+    }
+    .TeamStats {
+        color: #494949;
+        font-weight: 600;
+        font-size: 1.5rem;
+    }
+    .TeamAction {
+        background-color: #494949;
+        border-radius: 24px 24px 0  0 ;
+        width: 100vw;
+        height: 15vh;
+        color: #F3E7D7;
+        font-size: 1.5rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        p {
+          margin: 0 5vw;
+        }
+        button {
+            position: absolute;
+            bottom: 5vh;
+            right: 10svw;
+            color: #E75E55;
+            .Arrow {
+                width: 52px;
+                height: 44px;
+                color: #E75E55;
+            }
+        }
+    }
+
+  }
+}
